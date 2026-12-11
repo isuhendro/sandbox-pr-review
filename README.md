@@ -4,4 +4,4 @@ Scratch repository for testing the PR automation pipeline.
 
 ## License
 
-MIT
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file.
